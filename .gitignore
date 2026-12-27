@@ -1,0 +1,14 @@
+# Compiled classes & Eclipse build output
+build/
+*.class
+
+# Local config with DB/SMTP credentials (copy from config.properties.example)
+src/config.properties
+
+# Eclipse workspace / metadata
+.metadata/
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db

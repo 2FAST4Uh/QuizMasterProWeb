@@ -1,0 +1,17 @@
+# QuizMaster Pro Web Configuration
+# Copy this file to src/config.properties and update db.pass
+db.url=jdbc:mysql://127.0.0.1:3306/quizdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.pass=YOUR_MYSQL_PASSWORD
+
+# Branding & Support
+university.name=QuizMaster Pro
+support.email=support@quizpro.local
+support.phone=+91-00000-00000
+
+# Optional SMTP (leave empty for DEMO OTP mode)
+smtp.host=smtp.gmail.com
+smtp.port=465
+smtp.user=
+smtp.pass=
+smtp.from=

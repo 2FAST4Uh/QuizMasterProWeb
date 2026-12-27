@@ -1,0 +1,3 @@
+subject,topic,difficulty,marks,question,option_a,option_b,option_c,option_d,correct,explanation
+Java Programming,Strings,easy,1,Which class is immutable in Java?,StringBuilder,StringBuffer,String,ArrayList,C,String objects cannot be changed after creation.
+Database Management,Joins,medium,2,Which join returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,FULL JOIN,CROSS JOIN,B,INNER JOIN keeps only rows that match in both tables.
