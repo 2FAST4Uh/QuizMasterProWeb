@@ -13,9 +13,19 @@
 <head>
     <meta charset="UTF-8">
     <title>Register - QuizMaster Pro</title>
-    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=3">
+    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=4">
+    <script>(function(){try{var t=localStorage.getItem('qmp_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+    <script src="<%= ctx %>/assets/theme.js?v=1"></script>
 </head>
 <body class="auth-bg">
+<div class="theme-bar theme-float">
+    <select id="themeSelect" class="theme-select" onchange="setAppTheme(this.value)" aria-label="Select color theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="contrast">High Contrast</option>
+        <option value="contrast-dark">Contrast Dark</option>
+    </select>
+</div>
 <div class="auth-card" style="max-width:500px">
     <h1>Create Account</h1>
     <p class="auth-sub">Students can sign in immediately. Faculty accounts require admin approval.</p>

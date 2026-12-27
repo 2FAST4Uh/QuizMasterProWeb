@@ -14,7 +14,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><%= HtmlUtil.esc(exam.title) %> - Exam</title>
-    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=3">
+    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=4">
+    <script>(function(){try{var t=localStorage.getItem('qmp_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+    <script src="<%= ctx %>/assets/theme.js?v=1"></script>
 </head>
 <body class="<%= (exam.strict && blockClipboard) ? "no-select" : "" %>">
 
@@ -29,6 +31,12 @@
 <header class="topbar" style="position:sticky;top:0;z-index:60">
     <div class="topbar-title"><%= HtmlUtil.esc(exam.title) %> (<%= exam.questions.size() %> Questions)</div>
     <div class="topbar-actions">
+        <select id="themeSelect" class="theme-select" onchange="setAppTheme(this.value)" aria-label="Select color theme">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="contrast">High Contrast</option>
+            <option value="contrast-dark">Contrast Dark</option>
+        </select>
         <span id="warnBadge" class="pill pill-warn">Warnings: <span id="warnCnt"><%= exam.warnings %></span> / <%= exam.maxWarnings %></span>
         <span id="timerBadge" class="pill pill-info" style="font-size:14px">--:--</span>
         <button type="button" class="btn btn-primary btn-sm" onclick="submitExam(false)">Submit Exam</button>

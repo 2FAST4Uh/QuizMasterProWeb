@@ -16,7 +16,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><%= HtmlUtil.esc(uniName) %></title>
-    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=3">
+    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=4">
+    <script>(function(){try{var t=localStorage.getItem('qmp_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+    <script src="<%= ctx %>/assets/theme.js?v=1"></script>
 </head>
 <body>
 <div class="app-shell">
@@ -151,6 +153,17 @@
         <header class="topbar">
             <div class="topbar-title"><%= HtmlUtil.esc(uniName) %></div>
             <div class="topbar-actions">
+                <div class="theme-bar">
+                    <button type="button" class="btn btn-sm" onclick="toggleDarkTheme()" title="Toggle Light / Dark" aria-label="Toggle Light or Dark theme">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <select id="themeSelect" class="theme-select" onchange="setAppTheme(this.value)" aria-label="Select color theme">
+                        <option value="light">Light</option>
+                        <option value="dark">Dark</option>
+                        <option value="contrast">High Contrast</option>
+                        <option value="contrast-dark">Contrast Dark</option>
+                    </select>
+                </div>
                 <a class="btn btn-sm" href="<%= ctx %>/alerts">Alerts</a>
                 <a class="btn btn-sm" href="<%= ctx %>/calendar">Calendar</a>
                 <a class="btn btn-sm" href="<%= ctx %>/logout">Sign out</a>
