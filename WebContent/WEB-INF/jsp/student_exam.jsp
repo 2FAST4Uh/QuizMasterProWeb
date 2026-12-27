@@ -14,7 +14,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><%= HtmlUtil.esc(exam.title) %> - Exam</title>
-    <link rel="stylesheet" href="<%= ctx %>/assets/app.css">
+    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=2">
 </head>
 <body class="<%= (exam.strict && blockClipboard) ? "no-select" : "" %>">
 

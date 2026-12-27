@@ -13,7 +13,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Forgot Password - QuizMaster Pro</title>
-    <link rel="stylesheet" href="<%= ctx %>/assets/app.css">
+    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=2">
 </head>
 <body class="auth-bg">
 <div class="auth-card">
