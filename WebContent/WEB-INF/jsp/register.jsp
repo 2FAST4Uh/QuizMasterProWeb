@@ -13,7 +13,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Register - QuizMaster Pro</title>
-    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=2">
+    <link rel="stylesheet" href="<%= ctx %>/assets/app.css?v=3">
 </head>
 <body class="auth-bg">
 <div class="auth-card" style="max-width:500px">
